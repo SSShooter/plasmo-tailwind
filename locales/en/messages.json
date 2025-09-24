@@ -1,0 +1,122 @@
+{
+  "extensionName": {
+    "message": "Plasmo Tailwind Starter",
+    "description": "Extension name"
+  },
+  "extensionDescription": {
+    "message": "A modern browser extension starter template with Plasmo and Tailwind CSS",
+    "description": "Extension description"
+  },
+  "popupTitle": {
+    "message": "Plasmo Starter",
+    "description": "Popup title"
+  },
+  "popupSubtitle": {
+    "message": "Tailwind CSS & React",
+    "description": "Popup subtitle"
+  },
+  "welcome": {
+    "message": "Welcome",
+    "description": "Welcome message"
+  },
+  "starterTemplate": {
+    "message": "Starter Template",
+    "description": "Starter template label"
+  },
+  "currentPage": {
+    "message": "Current Page",
+    "description": "Current page label"
+  },
+  "exampleFeature": {
+    "message": "Example Feature",
+    "description": "Example feature label"
+  },
+  "openOptions": {
+    "message": "Open Options",
+    "description": "Open options button"
+  },
+  "runExample": {
+    "message": "Run Example",
+    "description": "Run example button"
+  },
+  "optionsTitle": {
+    "message": "Extension Settings",
+    "description": "Options page title"
+  },
+  "generalSettings": {
+    "message": "General Settings",
+    "description": "General settings section"
+  },
+  "theme": {
+    "message": "Theme",
+    "description": "Theme setting label"
+  },
+  "light": {
+    "message": "Light",
+    "description": "Light theme option"
+  },
+  "dark": {
+    "message": "Dark",
+    "description": "Dark theme option"
+  },
+  "auto": {
+    "message": "Auto",
+    "description": "Auto theme option"
+  },
+  "language": {
+    "message": "Language",
+    "description": "Language setting label"
+  },
+  "notifications": {
+    "message": "Notifications",
+    "description": "Notifications setting label"
+  },
+  "enableNotifications": {
+    "message": "Enable notifications",
+    "description": "Enable notifications checkbox"
+  },
+  "saving": {
+    "message": "Saving...",
+    "description": "Saving status"
+  },
+  "saved": {
+    "message": "Saved",
+    "description": "Saved status"
+  },
+  "saveSettings": {
+    "message": "Save Settings",
+    "description": "Save settings button"
+  },
+  "aboutThisTemplate": {
+    "message": "About This Template",
+    "description": "About section title"
+  },
+  "templateDescription": {
+    "message": "This is a starter template for building modern browser extensions with Plasmo framework and Tailwind CSS.",
+    "description": "Template description"
+  },
+  "features": {
+    "message": "Features",
+    "description": "Features section title"
+  },
+  "plasmoFramework": {
+    "message": "Plasmo framework for modern extension development",
+    "description": "Plasmo framework feature"
+  },
+  "tailwindCss": {
+    "message": "Tailwind CSS for rapid UI development",
+    "description": "Tailwind CSS feature"
+  },
+  "shadcnComponents": {
+    "message": "shadcn/ui components for beautiful interfaces",
+    "description": "shadcn/ui components feature"
+  },
+  "typeScript": {
+    "message": "TypeScript for type-safe development",
+    "description": "TypeScript feature"
+  },
+  "i18nSupport": {
+    "message": "Internationalization (i18n) support",
+    "description": "i18n support feature"
+  }
+}

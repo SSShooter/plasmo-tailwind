@@ -1,0 +1,122 @@
+{
+  "extensionName": {
+    "message": "Plasmo Tailwind 起始模板",
+    "description": "扩展名称"
+  },
+  "extensionDescription": {
+    "message": "一个使用 Plasmo 和 Tailwind CSS 的现代浏览器扩展起始模板",
+    "description": "扩展描述"
+  },
+  "popupTitle": {
+    "message": "Plasmo 起始模板",
+    "description": "弹窗标题"
+  },
+  "popupSubtitle": {
+    "message": "Tailwind CSS & React",
+    "description": "弹窗副标题"
+  },
+  "welcome": {
+    "message": "欢迎",
+    "description": "欢迎消息"
+  },
+  "starterTemplate": {
+    "message": "起始模板",
+    "description": "起始模板标签"
+  },
+  "currentPage": {
+    "message": "当前页面",
+    "description": "当前页面标签"
+  },
+  "exampleFeature": {
+    "message": "示例功能",
+    "description": "示例功能标签"
+  },
+  "openOptions": {
+    "message": "打开选项",
+    "description": "打开选项按钮"
+  },
+  "runExample": {
+    "message": "运行示例",
+    "description": "运行示例按钮"
+  },
+  "optionsTitle": {
+    "message": "扩展设置",
+    "description": "选项页面标题"
+  },
+  "generalSettings": {
+    "message": "常规设置",
+    "description": "常规设置部分"
+  },
+  "theme": {
+    "message": "主题",
+    "description": "主题设置标签"
+  },
+  "light": {
+    "message": "浅色",
+    "description": "浅色主题选项"
+  },
+  "dark": {
+    "message": "深色",
+    "description": "深色主题选项"
+  },
+  "auto": {
+    "message": "自动",
+    "description": "自动主题选项"
+  },
+  "language": {
+    "message": "语言",
+    "description": "语言设置标签"
+  },
+  "notifications": {
+    "message": "通知",
+    "description": "通知设置标签"
+  },
+  "enableNotifications": {
+    "message": "启用通知",
+    "description": "启用通知复选框"
+  },
+  "saving": {
+    "message": "保存中...",
+    "description": "保存状态"
+  },
+  "saved": {
+    "message": "已保存",
+    "description": "已保存状态"
+  },
+  "saveSettings": {
+    "message": "保存设置",
+    "description": "保存设置按钮"
+  },
+  "aboutThisTemplate": {
+    "message": "关于这个模板",
+    "description": "关于部分标题"
+  },
+  "templateDescription": {
+    "message": "这是一个使用 Plasmo 框架和 Tailwind CSS 构建现代浏览器扩展的起始模板。",
+    "description": "模板描述"
+  },
+  "features": {
+    "message": "特性",
+    "description": "特性部分标题"
+  },
+  "plasmoFramework": {
+    "message": "Plasmo 框架，用于现代扩展开发",
+    "description": "Plasmo 框架特性"
+  },
+  "tailwindCss": {
+    "message": "Tailwind CSS，用于快速 UI 开发",
+    "description": "Tailwind CSS 特性"
+  },
+  "shadcnComponents": {
+    "message": "shadcn/ui 组件，用于美观的界面",
+    "description": "shadcn/ui 组件特性"
+  },
+  "typeScript": {
+    "message": "TypeScript，用于类型安全的开发",
+    "description": "TypeScript 特性"
+  },
+  "i18nSupport": {
+    "message": "国际化 (i18n) 支持",
+    "description": "i18n 支持特性"
+  }
+}
